@@ -1,0 +1,61 @@
+@font-face{font-family:DM;src:url(assets/dm-sans-medium.ttf);font-weight:500;font-display:swap}
+@font-face{font-family:DM;src:url(assets/dm-sans-semibold.ttf);font-weight:600;font-display:swap}
+@font-face{font-family:Inter;src:url(assets/inter-regular.ttf);font-display:swap}
+* { box-sizing:border-box; margin:0 }
+body {
+  background:#0b202c; color:#fff; font:16px/1.6 Inter,Arial,sans-serif;
+  min-height:100vh; min-height:100svh; position:relative; isolation:isolate;
+  display:grid; grid-template-rows:auto 1fr auto;
+  padding:clamp(30px,6vh,80px) 7vw 30px;
+}
+body::before, body::after { content:""; position:absolute; inset:0; z-index:-1 }
+body::before {
+  background:url(assets/itamaraty.jpg) 93% 52% / max(145vw,235vh) auto no-repeat;
+  filter:grayscale(1); opacity:.77;
+}
+body::after {
+  background:linear-gradient(90deg,#091f2bf7 4%,#0b2331de 35%,#12374b36 95%),
+    linear-gradient(#09233455,transparent 45%,#061f2ee6);
+}
+header, footer, .contato { display:flex; align-items:center }
+header { gap:22px; text-transform:uppercase }
+.marca { font:600 22px/1.12 DM,Arial,sans-serif; letter-spacing:.025em }
+.marca span { display:block; letter-spacing:.135em }
+.atividade { font-size:10px; letter-spacing:.27em; border-left:1px solid #ffffff66; padding:12px 0 12px 22px }
+main { align-self:center; padding:70px 0 }
+.aviso { font:600 13px DM,Arial,sans-serif; letter-spacing:.17em; text-transform:uppercase; color:#c5d6c4 }
+h1 { margin:24px 0; font:500 clamp(44px,5.25vw,94px)/1.06 DM,Arial,sans-serif; letter-spacing:-.05em }
+em { font-style:normal; color:#c5d6c4; white-space:nowrap }
+.texto { font-size:clamp(16px,1.3vw,20px); max-width:43ch; color:#e1e9ec }
+a,button { color:inherit; text-underline-offset:4px }
+.contato {
+  width:fit-content; gap:12px; padding:16px 25px; margin-top:34px;
+  background:#c5d6c4; color:#0b202c; border-radius:3px; text-decoration:none;
+  font:600 16px DM,Arial,sans-serif; transition:background .2s;
+}
+.contato img { filter:brightness(.16) }
+.contato:hover { background:#edf4ec }
+footer { justify-content:space-between; gap:12px; flex-wrap:wrap; border-top:1px solid #ffffff38; padding-top:22px; font-size:12px; color:#cfdbdf }
+button { padding:0; background:none; border:none; cursor:pointer; font:inherit }
+footer a { text-decoration:none; color:white; font:600 13px DM,Arial,sans-serif }
+footer a:hover,button:hover { text-decoration:underline }
+dialog { margin:auto; padding:30px; max-width:min(90vw,460px); border:0; color:#102c3b }
+dialog::backdrop { background:#031520cc }
+dialog p { margin:16px 0 }
+dialog button { padding:10px 20px; background:#102c3b; color:white }
+@media(max-width:760px) {
+  body { padding:34px 6vw 24px }
+  body::before { background-size:auto 124%; background-position:74% center }
+  body::after { background:linear-gradient(165deg,#09233477,#082230e6 52%,#071e2af7) }
+  .marca { font-size:17px }
+  header { gap:14px }
+  .atividade { font-size:9px; padding-left:14px }
+  main { padding:64px 0 }
+  h1 { font-size:clamp(35px,10vw,55px); margin:18px 0; line-height:1.1 }
+  .aviso { font-size:11px }
+  footer { flex-direction:column; align-items:flex-start; gap:8px }
+}
+@media(prefers-reduced-motion:no-preference) {
+  main { animation:entrada .7s ease-out }
+  @keyframes entrada { from { opacity:0; transform:translateY(12px) } }
+}
