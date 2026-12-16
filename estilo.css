@@ -27,7 +27,7 @@ main { align-self:center; padding:70px 0 }
 h1 { margin:24px 0; font:500 clamp(44px,5.25vw,94px)/1.06 DM,Arial,sans-serif; letter-spacing:-.05em }
 em { font-style:normal; color:#c5d6c4; white-space:nowrap }
 .texto { font-size:clamp(16px,1.3vw,20px); max-width:43ch; color:#e1e9ec }
-a,button { color:inherit; text-underline-offset:4px }
+a { color:inherit; text-underline-offset:4px }
 .contato {
   width:fit-content; gap:12px; padding:16px 25px; margin-top:34px;
   background:#c5d6c4; color:#0b202c; border-radius:3px; text-decoration:none;
@@ -36,13 +36,8 @@ a,button { color:inherit; text-underline-offset:4px }
 .contato img { filter:brightness(.16) }
 .contato:hover { background:#edf4ec }
 footer { justify-content:space-between; gap:12px; flex-wrap:wrap; border-top:1px solid #ffffff38; padding-top:22px; font-size:12px; color:#cfdbdf }
-button { padding:0; background:none; border:none; cursor:pointer; font:inherit }
 footer a { text-decoration:none; color:white; font:600 13px DM,Arial,sans-serif }
-footer a:hover,button:hover { text-decoration:underline }
-dialog { margin:auto; padding:30px; max-width:min(90vw,460px); border:0; color:#102c3b }
-dialog::backdrop { background:#031520cc }
-dialog p { margin:16px 0 }
-dialog button { padding:10px 20px; background:#102c3b; color:white }
+footer a:hover { text-decoration:underline }
 @media(max-width:760px) {
   body { padding:34px 6vw 24px }
   body::before { background-size:auto 124%; background-position:74% center }
