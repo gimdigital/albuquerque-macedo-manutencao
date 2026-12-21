@@ -25,7 +25,7 @@ header { gap:22px; text-transform:uppercase }
 main { align-self:center; padding:70px 0 }
 .aviso { font:600 15px DM,Arial,sans-serif; letter-spacing:.17em; text-transform:uppercase; color:#c5d6c4 }
 h1 { max-width:11em; text-wrap:balance; margin:24px 0; font:500 clamp(44px,5.25vw,94px)/1.06 DM,Arial,sans-serif; letter-spacing:-.05em }
-em { font-style:normal; color:#c5d6c4; white-space:nowrap }
+em { font-style:normal; color:#c5d6c4 }
 .texto { text-wrap:pretty; font-size:clamp(16px,1.3vw,20px); max-width:43ch; color:#e1e9ec }
 a { color:inherit; text-underline-offset:4px }
 .contato {
@@ -42,7 +42,7 @@ footer a:hover { text-decoration:underline }
   body::after { background:linear-gradient(165deg,#09233477,#082230e6 52%,#071e2af7) }
   .marca { font-size:17px }
   header { gap:14px }
-  .atividade { font-size:9px; padding-left:14px }
+  .atividade { font-size:9px; padding:4px 0 4px 14px; max-width:13em; letter-spacing:.19em }
   main { padding:64px 0 }
   h1 { font-size:clamp(35px,10vw,55px); margin:18px 0; line-height:1.1 }
   .aviso { font-size:11px }
