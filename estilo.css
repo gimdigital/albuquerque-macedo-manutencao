@@ -57,8 +57,8 @@ footer a:hover { text-decoration:underline }
 }
 
 .am-email { display:flex; flex-wrap:wrap; gap:0 22px; align-items:center; margin-top:16px }
-.am-email .am-address { color:#fff; font-size:clamp(14px,4vw,17px); overflow-wrap:anywhere; -webkit-user-select:all; user-select:all; cursor:text }
-.am-email .am-copy-email:not([hidden]) { display:inline-flex; align-items:center; gap:8px; min-height:44px; padding:0; background:transparent; color:#d5e8d5; font:600 15px DM,Arial,sans-serif; cursor:pointer; border:0; box-shadow:none; text-transform:none; letter-spacing:normal }
+.am-email .am-address { color:#fff; font-size:14px; overflow-wrap:anywhere; -webkit-user-select:all; user-select:all; cursor:text }
+.am-email .am-copy-email:not([hidden]) { display:inline-flex; align-items:center; gap:8px; min-height:44px; padding:0; background:transparent; color:#d5e8d5; font:600 14px DM,Arial,sans-serif; cursor:pointer; border:0; box-shadow:none; text-transform:none; letter-spacing:normal }
 .am-email .am-copy-email[hidden] { display:none }
 .am-email .am-copy-email:hover { color:white; text-decoration:underline; text-underline-offset:4px }
 .am-email .am-copy-email:focus-visible { outline:2px solid white; outline-offset:4px }
