@@ -33,8 +33,10 @@ a { color:inherit; text-underline-offset:4px }
 .contato {
   width:fit-content; border:0; padding:16px 25px; margin-top:34px;
   background:#c5d6c4; color:#0b202c; border-radius:3px; text-decoration:none;
-  font:600 16px DM,Arial,sans-serif; cursor:not-allowed;
+  font:600 16px DM,Arial,sans-serif; cursor:pointer;
 }
+.contato:hover { background:#edf4ec }
+.contato:focus-visible { outline:2px solid white; outline-offset:4px }
 footer { justify-content:space-between; gap:12px; flex-wrap:wrap; border-top:1px solid #ffffff38; padding-top:22px; font-size:14px; text-wrap:balance; color:#cfdbdf }
 footer a { text-decoration:none; color:white; white-space:nowrap; font:600 15px DM,Arial,sans-serif }
 footer a:hover { text-decoration:underline }
