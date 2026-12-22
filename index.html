@@ -8,7 +8,7 @@
   <meta name="theme-color" content="#0b202c">
   <title>Albuquerque Macedo Advocacia e Consultoria | Novo site em desenvolvimento</title>
   <link rel="icon" href="assets/favicon.svg">
-  <link rel="stylesheet" href="estilo.css?v=5">
+  <link rel="stylesheet" href="estilo.css?v=6">
 </head>
 <body>
   <header>
@@ -20,9 +20,50 @@
     <h1>Estratégia jurídica e institucional para <em>setores regulados</em></h1>
     <p class="texto">O novo site do Albuquerque Macedo estará disponível em breve. Enquanto isso, nosso escritório segue à disposição para atender você.</p>
     <a class="contato" href="mailto:contato@albuquerquemacedo.adv.br">Entre em contato</a>
+    <div class="am-email">
+      <span class="am-address">contato@albuquerquemacedo.adv.br</span>
+      <button type="button" class="am-copy-email" hidden>
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+          <rect x="8" y="8" width="13" height="13" rx="2"/>
+          <path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v9a1 1 0 0 0 1 1h1"/>
+        </svg>
+        Copiar e-mail
+      </button>
+    </div>
+    <p class="am-feedback" role="status" aria-live="polite"></p>
   </main>
   <footer>
     <p>Orgulhosamente desenvolvido por <a href="https://www.gimdigital.com.br/">Gim Digital</a></p>
   </footer>
+<script>
+(() => {
+  const row = document.querySelector('.am-email');
+  if (!row || row.dataset.ready) return;
+  const email = row.querySelector('.am-address');
+  const copy = row.querySelector('.am-copy-email');
+  const status = row.nextElementSibling;
+  const contact = row.previousElementSibling;
+  row.dataset.ready = 'true';
+  copy.hidden = false;
+  contact.addEventListener('click', () => {
+    status.textContent = 'Se o aplicativo de e-mail não abrir, copie o endereço acima.';
+  });
+  copy.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(email.textContent.trim());
+      status.textContent = 'E-mail copiado!';
+    } catch {
+      status.textContent = 'Selecione o endereço acima e use a opção Copiar do seu dispositivo.';
+      const selection = window.getSelection();
+      if (selection) {
+        selection.selectAllChildren(email);
+        if (selection.toString() === email.textContent) {
+          status.textContent = 'Endereço selecionado. Use a opção Copiar do seu dispositivo.';
+        }
+      }
+    }
+  });
+})();
+</script>
 </body>
 </html>

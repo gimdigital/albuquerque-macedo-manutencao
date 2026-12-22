@@ -47,7 +47,6 @@ footer a:hover { text-decoration:underline }
   .marca { font-size:17px }
   header { gap:14px }
   .atividade { font-size:9px; padding:4px 0 4px 14px; max-width:13em; letter-spacing:.19em }
-  main { padding:64px 0 }
   h1 { font-size:clamp(35px,10vw,55px); margin:18px 0; line-height:1.1 }
   .aviso { font-size:11px }
   footer { flex-direction:column; align-items:flex-start; gap:8px }
@@ -55,4 +54,16 @@ footer a:hover { text-decoration:underline }
 @media(prefers-reduced-motion:no-preference) {
   main { animation:entrada .7s ease-out }
   @keyframes entrada { from { opacity:0; transform:translateY(12px) } }
+}
+
+.am-email { display:flex; flex-wrap:wrap; gap:0 22px; align-items:center; margin-top:16px }
+.am-email .am-address { color:#fff; font-size:clamp(14px,4vw,17px); overflow-wrap:anywhere; -webkit-user-select:all; user-select:all; cursor:text }
+.am-email .am-copy-email:not([hidden]) { display:inline-flex; align-items:center; gap:8px; min-height:44px; padding:0; background:transparent; color:#d5e8d5; font:600 15px DM,Arial,sans-serif; cursor:pointer; border:0; box-shadow:none; text-transform:none; letter-spacing:normal }
+.am-email .am-copy-email[hidden] { display:none }
+.am-email .am-copy-email:hover { color:white; text-decoration:underline; text-underline-offset:4px }
+.am-email .am-copy-email:focus-visible { outline:2px solid white; outline-offset:4px }
+.am-feedback { font-size:14px; color:#e1e9ec; min-height:1.6em; max-width:52ch }
+@media(max-width:760px) {
+  main { padding:42px 0 24px }
+  .am-email { margin-top:22px }
 }
