@@ -10,7 +10,9 @@ body {
 }
 body::before, body::after { content:""; position:absolute; inset:0; z-index:-1 }
 body::before {
-  background:url(assets/itamaraty.jpg) 93% 52% / max(145vw,235vh) auto no-repeat;
+  left:31%;
+  background:url(assets/congresso.jpg) 30% 70% / cover no-repeat;
+  mask-image:linear-gradient(90deg, transparent, #000 45%);
   filter:grayscale(1); opacity:.77;
 }
 body::after {
@@ -38,8 +40,8 @@ footer a { text-decoration:none; color:white; white-space:nowrap; font:600 15px 
 footer a:hover { text-decoration:underline }
 @media(max-width:760px) {
   body { padding:34px 6vw 24px }
-  body::before { background-size:auto 124%; background-position:74% center }
-  body::after { background:linear-gradient(165deg,#09233477,#082230e6 52%,#071e2af7) }
+  body::before { left:0; mask-image:none; background-size:cover; background-position:35% center }
+  body::after { background:linear-gradient(165deg,#09233477,#082230c9 50%,#071e2a88 74%,#071e2ae8) }
   .marca { font-size:17px }
   header { gap:14px }
   .atividade { font-size:9px; padding:4px 0 4px 14px; max-width:13em; letter-spacing:.19em }
