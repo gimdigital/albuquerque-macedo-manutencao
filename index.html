@@ -8,7 +8,7 @@
   <meta name="theme-color" content="#0b202c">
   <title>Albuquerque Macedo Advocacia e Consultoria | Novo site em desenvolvimento</title>
   <link rel="icon" href="assets/favicon.svg">
-  <link rel="stylesheet" href="estilo.css?v=7">
+  <link rel="stylesheet" href="estilo.css?v=8">
 </head>
 <body>
   <header>
@@ -30,6 +30,7 @@
         Copiar e-mail
       </button>
     </div>
+    <p class="am-email-help">Se o aplicativo de e-mail não abrir, copie o endereço acima.</p>
     <p class="am-feedback" role="status" aria-live="polite"></p>
   </main>
   <footer>
@@ -41,13 +42,9 @@
   if (!row || row.dataset.ready) return;
   const email = row.querySelector('.am-address');
   const copy = row.querySelector('.am-copy-email');
-  const status = row.nextElementSibling;
-  const contact = row.previousElementSibling;
+  const status = row.parentElement.querySelector('.am-feedback');
   row.dataset.ready = 'true';
   copy.hidden = false;
-  contact.addEventListener('click', () => {
-    status.textContent = 'Se o aplicativo de e-mail não abrir, copie o endereço acima.';
-  });
   copy.addEventListener('click', async () => {
     try {
       await navigator.clipboard.writeText(email.textContent.trim());

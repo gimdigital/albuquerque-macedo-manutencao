@@ -57,12 +57,14 @@ footer a:hover { text-decoration:underline }
 }
 
 .am-email { display:flex; flex-wrap:wrap; gap:0 22px; align-items:center; margin-top:16px }
-.am-email .am-address { color:#fff; font-size:14px; overflow-wrap:anywhere; -webkit-user-select:all; user-select:all; cursor:text }
-.am-email .am-copy-email:not([hidden]) { display:inline-flex; align-items:center; gap:8px; min-height:44px; padding:0; background:transparent; color:#d5e8d5; font:600 14px DM,Arial,sans-serif; cursor:pointer; border:0; box-shadow:none; text-transform:none; letter-spacing:normal }
+.am-email .am-address { color:#fff; overflow-wrap:anywhere; -webkit-user-select:all; user-select:all; cursor:text }
+.am-email .am-copy-email:not([hidden]) { display:inline-flex; align-items:center; gap:8px; min-height:44px; padding:0; background:transparent; color:#d5e8d5; cursor:pointer; border:0; box-shadow:none; text-transform:none; letter-spacing:normal }
 .am-email .am-copy-email[hidden] { display:none }
 .am-email .am-copy-email:hover { color:white; text-decoration:underline; text-underline-offset:4px }
 .am-email .am-copy-email:focus-visible { outline:2px solid white; outline-offset:4px }
-.am-feedback { font-size:14px; color:#e1e9ec; min-height:1.6em; max-width:52ch }
+.am-email .am-address, .am-email .am-copy-email:not([hidden]), .am-email-help, .am-feedback { font:normal 400 12px/1.6 Inter,Arial,sans-serif }
+.am-email-help, .am-feedback { color:#e1e9ec; max-width:60ch }
+.am-feedback { min-height:1.6em }
 @media(max-width:760px) {
   main { padding:42px 0 24px }
   .am-email { margin-top:22px }
